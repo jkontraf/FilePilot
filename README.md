@@ -1,5 +1,8 @@
 # FilePilot — Secure Document Management System
 
+> **Team project · University of Derby (Mediterranean College)**
+> Co-developed as a two-person team with [Nikiforos Plastiras](https://github.com/Nikif9301), with equal responsibility for design and implementation. We pair-programmed and pushed from his account; the original repository is [Nikif9301/SDMS](https://github.com/Nikif9301/SDMS).
+
 A full-stack web application for secure, role-based document management with two-factor authentication, file encryption, and comprehensive audit logging.
 
 ---
